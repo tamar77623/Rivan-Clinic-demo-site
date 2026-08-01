@@ -1,0 +1,291 @@
+/* 1. استدعاء خط Cairo الاحترافي */
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap');
+
+/* 2. المتغيرات اللونية لتسهيل التعديل المستقبلي */
+:root {
+  --primary: #0284c7;
+  --primary-dark: #0369a1;
+  --primary-light: #e0f2fe;
+  --dark-bg: #0f172a;
+  --light-bg: #f8fafc;
+  --text-main: #1e293b;
+  --text-muted: #64748b;
+  --white: #ffffff;
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.05);
+  --shadow-lg: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+/* 3. إعدادات الصفحة الأساسية */
+* {
+  box-sizing: border-box;
+  font-family: 'Cairo', sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #f1f5f9;
+  color: var(--text-main);
+  direction: rtl;
+  line-height: 1.6;
+}
+
+/* 4. الهيدر المتقدم */
+header {
+  background: linear-gradient(135deg, var(--dark-bg) 0%, #1e293b 100%);
+  color: var(--white);
+  font-weight: 700;
+  font-size: 1.05rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 5%;
+  min-height: 80px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  backdrop-filter: blur(10px);
+}
+
+/* حركة خط أسفل نصوص الهيدر عند التأشير */
+header p {
+  margin: 0 15px;
+  display: inline-block;
+  cursor: pointer;
+  position: relative;
+  padding-bottom: 5px;
+  transition: color 0.3s ease;
+}
+
+header p::after {
+  content: '';
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: 0;
+  right: 0;
+  background-color: #38bdf8;
+  transition: width 0.3s ease;
+  border-radius: 2px;
+}
+
+header p:hover {
+  color: #38bdf8;
+}
+
+header p:hover::after {
+  width: 100%;
+}
+
+header .img img {
+  width: 55px;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 2px 4px rgba(0,0,0,0.3));
+  transition: transform 0.3s ease;
+  border-radius: 3.5px;
+  cursor: pointer;
+}
+
+header .img img:hover {
+  transform: scale(1.05);
+}
+
+/* 5. قسم الإعلانات */
+.ads {
+  background: linear-gradient(135deg, var(--primary-light) 0%, #bae6fd 100%);
+  text-align: center;
+  font-weight: 800;
+  color: var(--primary-dark);
+  padding: 25px 20px;
+  margin: 30px auto;
+  max-width: 1100px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.ads button {
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: var(--white);
+  border: none;
+  width: 160px;
+  height: 50px;
+  border-radius: 10px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 17px;
+  margin-top: 15px;
+  box-shadow: 0 4px 15px rgba(2, 132, 199, 0.3);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.ads button:hover {
+  transform: translateY(-3px) scale(1.02);
+  box-shadow: 0 8px 22px rgba(2, 132, 199, 0.45);
+}
+
+/* 6. الأقسام التعريفية */
+.aboutme, .Services, .Workingdays {
+  background-color: var(--white);
+  color: var(--text-main);
+  text-align: center;
+  max-width: 1100px;
+  margin: 30px auto;
+  padding: 35px 25px;
+  border-radius: 16px;
+  box-shadow: var(--shadow-sm);
+  border-right: 6px solid var(--primary);
+  transition: all 0.3s ease;
+}
+
+.aboutme:hover, .Services:hover, .Workingdays:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-lg);
+}
+
+/* 7. قسم الأطباء */
+.doctors {
+  text-align: center;
+  padding: 60px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.doctors h3 {
+  color: var(--dark-bg);
+  font-size: 32px;
+  font-weight: 800;
+  margin-bottom: 40px;
+  position: relative;
+  display: inline-block;
+}
+
+.doctors h3::after {
+  content: '';
+  display: block;
+  width: 60%;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary), #38bdf8);
+  margin: 8px auto 0;
+  border-radius: 2px;
+}
+
+.doctors > div {
+  display: inline-block;
+  vertical-align: top;
+  background-color: var(--white);
+  width: 270px;
+  margin: 15px;
+  padding: 35px 20px;
+  border-radius: 20px;
+  box-shadow: var(--shadow-sm);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  border: 1px solid #f1f5f9;
+}
+
+.doctors > div:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(2, 132, 199, 0.15);
+  border-color: #bae6fd;
+}
+
+.doctors img {
+  width: 115px;
+  height: 115px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+  border: 4px solid var(--primary-light);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease;
+}
+
+.doctors > div:hover img {
+  transform: scale(1.05);
+}
+
+.doctors h4 {
+  color: var(--text-main);
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.doctor1, .doctor2, .doctor3 {
+  cursor: pointer;
+}
+
+/* 8. قسم الحجز الاحترافي */
+.reservation{
+  max-width: 520px;
+  margin: 60px auto;
+  padding: 45px 35px;
+  background-color: var(--white);
+  border-radius: 24px;
+  box-shadow: var(--shadow-lg);
+  border: 1px solid #f1f5f9;
+}
+.return{
+    max-width: 400px;
+    text-align: center;
+    margin: auto;
+}
+.reservation input,
+.reservation select {
+  width: 100%;
+  padding: 15px 18px;
+  margin-bottom: 22px;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 12px;
+  font-size: 15px;
+  color: var(--text-main);
+  background-color: var(--light-bg);
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+.reservation input:focus,
+.reservation select:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 4px rgba(2, 132, 199, 0.15);
+  background-color: var(--white);
+}
+
+.reservation button,#return{
+  width: 100%;
+  padding: 16px;
+  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+  color: var(--white);
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(2, 132, 199, 0.28);
+  transition: all 0.3s ease;
+}
+
+.reservation button:hover,#return:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 12px 25px rgba(2, 132, 199, 0.4);
+}
+
+.reservation button:active , #return:active{
+  transform: translateY(0);
+}
+#return{
+    display: none;
+}
+#reservation{
+  height: 60px;
+  font-weight: bold;
+  font-size: 15px;
+}
+h5{
+  text-align: center;
+  font-weight: bolder;
+  font-size: large;
+}
