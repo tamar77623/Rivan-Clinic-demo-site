@@ -62,7 +62,7 @@ callme.onclick =function(){
     retur.style.display = 'block'
 }
 reservation.onclick = function(){
-    window.open('https://web.whatsapp.com/send?autoload=1&app_absent=0&phone=9647733339594&text')
+    window.open('https://web.whatsapp.com/send?autoload=1&app_absent=0&phone=9647833555193&text')
 }
 retur.onclick = function(){
     aboutme.style.display = 'block';
