@@ -23,12 +23,12 @@ function x(){
 }
 home.onclick = function(){
     aboutme.style.display = 'block';
-    ads.style.display = 'none';
-    Services.style.display = 'none';
-    doctor.style.display = 'none';
+    ads.style.display = 'block';
+    Services.style.display = 'block';
+    doctor.style.display = 'block';
     Workingdays.style.display = 'none';
-    reservation2.style.display ='none';
-    retur.style.display = 'block'
+    reservation2.style.display ='block';
+    retur.style.display = 'none'
 }
 Ourservices.onclick = function(){
     aboutme.style.display = 'none';
