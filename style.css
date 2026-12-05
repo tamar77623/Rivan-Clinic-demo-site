@@ -292,127 +292,24 @@ h5{
 /* ============================= */
 /* Responsive Design - Mobile    */
 /* ============================= */
-
 @media screen and (max-width: 768px) {
 
-    /* Header */
     header {
-        flex-direction: column;
-        justify-content: center;
-        gap: 15px;
-        padding: 15px 5%;
-        min-height: auto;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        min-height: 60px;
+        padding: 8px 3%;
+        gap: 5px;
+        font-size: 13px;
     }
 
     header p {
-        margin: 5px 8px;
-        font-size: 14px;
+        margin: 0 5px;
+        font-size: 12px;
     }
 
     header .img img {
-        width: 45px;
-    }
-
-    /* Ads */
-    .ads {
-        margin: 20px 15px;
-        padding: 20px 15px;
-    }
-
-    .ads button {
-        max-width: 100%;
-    }
-
-    /* About, Services, Working days */
-    .aboutme,
-    .Services,
-    .Workingdays {
-        margin: 20px 15px;
-        padding: 25px 18px;
-    }
-
-    /* Doctors */
-    .doctors {
-        padding: 40px 10px;
-    }
-
-    .doctors h3 {
-        font-size: 26px;
-        margin-bottom: 25px;
-    }
-
-    .doctors > div {
-        width: min(100% - 30px, 320px);
-        margin: 12px auto;
-        display: block;
-    }
-
-    /* Reservation */
-    .reservation {
-        width: calc(100% - 30px);
-        margin: 35px auto;
-        padding: 30px 20px;
-    }
-
-    .return {
-        width: calc(100% - 30px);
-    }
-
-    .reservation input,
-    .reservation select {
-        padding: 13px;
-        font-size: 14px;
-    }
-
-    .reservation button,
-    #return {
-        font-size: 16px;
-    }
-
-    #reservation {
-        height: 55px;
-    }
-
-    h5 {
-        font-size: 17px;
-    }
-}
-
-/* Small phones */
-@media screen and (max-width: 480px) {
-
-    header p {
-        font-size: 12px;
-        margin: 5px;
-    }
-
-    .doctors h3 {
-        font-size: 23px;
-    }
-
-    .reservation {
-        padding: 25px 15px;
-    }
-
-    .ads {
-        padding: 18px 12px;
-    }
-}
-
-/* Tablets */
-@media screen and (min-width: 769px) and (max-width: 1024px) {
-
-    .aboutme,
-    .Services,
-    .Workingdays {
-        margin: 25px 20px;
-    }
-
-    .doctors > div {
-        width: 240px;
-    }
-
-    .reservation {
-        max-width: 480px;
+        width: 40px;
     }
 }
