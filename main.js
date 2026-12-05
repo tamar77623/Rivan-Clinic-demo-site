@@ -26,7 +26,7 @@ home.onclick = function(){
     ads.style.display = 'block';
     Services.style.display = 'block';
     doctor.style.display = 'block';
-    Workingdays.style.display = 'none';
+    Workingdays.style.display = 'block';
     reservation2.style.display ='block';
     retur.style.display = 'none'
 }
